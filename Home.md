@@ -8,15 +8,3 @@ Main distribution channels for this mod:
 
   - Curse: 
   - Modrinth: 
-
-## Description
-
-The mod adds only a few things to the game:
-
-![](https://github.com/MichaelBurger3/anthilloutside/blob/master/documentation/items-brief.png)
-
-  - *Red Ant Hive*: Ant breeding and processing block.
-  - *Red Ants*: Workers in Hives, or placed as Ant Trail for item transport.
-  - *Red Sugar*: Hive colony growth and work accelerator.
-  - *Covered Ant Trail*: Hollow wood log for unidirectional item transport.
-  - *Queen's Lair*: Starter nest with pygmy ants. Feed it with Red Sugar to make a grown Hive.
