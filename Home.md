@@ -2,7 +2,7 @@ A [Minecraft](https://minecraft.net/) (Java Edition) mod adding Red Ants, which 
 
 ![](https://github.com/MichaelBurger3/anthilloutside/blob/master/documentation/anhill-screenshot1.gif)
 
-### Distribution file download
+## Distribution file download
 
 Main distribution channels for this mod:
 
