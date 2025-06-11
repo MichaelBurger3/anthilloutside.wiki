@@ -1,4 +1,3 @@
-## Getting Started
 [Red Ant Hives](https://github.com/MichaelBurger3/anthilloutside/wiki/Red-Ant-Hives) can be found when mining Redstone Ore (low chance, but you'll
 eventually get one). This is then a new colony with no workers yet, so place
 it down and give it some time to produce worker ants. By putting Red Sugar
